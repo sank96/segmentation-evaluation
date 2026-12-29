@@ -16,7 +16,7 @@ setuptools.setup(
     url="https://github.com/mett96/segmentation-evaluation",
     install_requires=['numpy',
                       'Shapely',
-                      'opencv-contrib-python==3.4.2.17'],
+                      'opencv-contrib-python==4.14.0.94'],
     packages=setuptools.find_packages(),
     license="GPLv3",
     classifiers=[
@@ -24,13 +24,14 @@ setuptools.setup(
         "Intended Audience :: Developers",
         "Intended Audience :: Science/Research",
         "Programming Language :: Python :: 3",
-        "Programming Language :: Python :: 3.6",
-        "Programming Language :: Python :: 3.7",
+        "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.13",
+        "Programming Language :: Python :: 3.14",
         "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
         "Operating System :: OS Independent",
         "Natural Language :: English",
         "Programming Language :: Python :: Implementation :: PyPy",
         "Topic :: Scientific/Engineering :: Image Recognition"
     ],
-    python_requires='>=3.6',
+    python_requires='>=3.12',
 )
