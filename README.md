@@ -118,6 +118,7 @@ Each polygon must contain a key `"label"` with the name (as string) and `"points
 
 ## Version
 - `1.0`: first release 
+- `1.1`: OpenCV 4.14, requires Python 3.12 or later
 
 ## Credits 
 The tool was written by:
